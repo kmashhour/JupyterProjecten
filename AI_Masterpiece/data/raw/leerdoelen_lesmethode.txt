@@ -1,0 +1,332 @@
+Leerdoelen
+Herkomst: ongemarkeerde leerdoelen komen uit de aangeleverde lesmethode; aanvullende leerdoelen zijn afzonderlijk gemarkeerd.
+
+Informatieverwerkende systemen
+•	Een voorlopige definitie geven van informatica.
+•	Uitleggen hoe het proces van informatieverwerking verloopt.
+•	Een communicatiemodel beschrijven.
+•	Uitleggen op welke manieren informatie vastgelegd wordt.
+•	Een (informatieverwerkend) systeem herkennen.
+•	De componenten van een informatieverwerkend systeem beschrijven.
+•	Een aantal verschillende soorten informatiesystemen herkennen.
+Informatica in de samenleving
+•	weet ik wat ubiquitous (pervasive) computing is;
+•	kan ik voorbeelden van apparaten noemen die geschikt zijn voor ubiquitous computing;
+•	weet ik wat ambient intelligence is;
+•	kan ik het verschil tussen ubiquitous computing en ambient intelligence aangeven;
+•	kan ik de drie basiselementen noemen voor ambient intelligence;
+•	weet ik wat het internet of things is;
+•	weet ik wat smart objects en smart en connected devices zijn;
+•	kan ik uitleggen hoe het internet of things het internet verandert;
+•	weet ik wat embedded systems zijn;
+•	kan ik een aantal kenmerken van embedded systems opnoemen;
+•	weet ik wat domotica is;
+•	kan ik de vijf niveaus van woningautomatisering benoemen;
+•	weet ik wat een protocol is;
+•	ken ik een aantal domoticaprotocollen;
+•	kan ik de voor- en nadelen van de verschillende protocollen aangeven;
+•	kan ik een aantal voorbeelden van wearables opnoemen;
+•	kan ik de rol van wearables in de gezondheidszorg aangeven;
+•	weet ik wat virtual reality is;
+•	kan ik toepassingen van virtual reality benoemen;
+•	weet ik wat augmented reality is;
+•	kan ik toepassingen van augmented reality benoemen;
+•	kan ik het verschil tussen virtual reality en augmented reality aangeven;
+•	weet ik wat human awareness is;
+•	weet ik wat ambient awareness is;
+•	kan ik een aantal voorbeelden van ambient intelligence noemen;
+•	kan ik een aantal voorbeelden van thuisgebruik noemen;
+•	kan ik de rol van ambient intelligence bij het ontwikkelen van de smartcar aangeven;
+•	kan ik de verschillende niveaus van geautomatiseerd rijden benoemen;
+•	kan ik een aantal voorbeelden van ambient intelligence in de auto noemen en de werking daarvan uitleggen;
+•	kan ik toepassingen in de gezondheidszorg benoemen;
+•	kan ik de rol van de sociale media in onze maatschappij duiden;
+•	kan ik een positief effect van sociale media benoemen
+•	kan ik een negatief effect van de sociale media benoemen;
+•	kan ik aangeven hoe privacy in de knel kan komen door de rol van de sociale media;
+•	kan ik aangeven hoe privacy in de knel kan komen door de rol van het bedrijfsleven;
+•	kan ik aangeven hoe privacy in de knel kan komen door de rol van de overheid;
+•	ben ik op de hoogte van de laatste wetgeving omtrent privacy;
+•	kan ik een aantal vormen van beveiliging;
+•	kan ik aangeven waaraan een goed back-up systeem moet voldoen;
+•	weet ik wat malware is en kun je een paar voorbeelden noemen;
+•	kan ik aangeven hoe systemen geïnfecteerd kunnen worden door malware;
+•	kan ik de stappen aangeven die nodig zijn voor een goede beveiliging van data;
+•	kan ik verschillende voorbeelden van authenticatie noemen;
+•	weet ik dat wanneer ik data veilig wil versturen, ik ze moet versleutelen.
+Computerarchitectuur
+•	het basisschema van een computer beschrijven;
+•	uitleggen wat de functie van een chipset is;
+•	de termen bus, klok, CPU, werkgeheugen en opslag omschrijven;
+•	de bouw en de werking van de bus uitleggen;
+•	de werking van de CPU uitleggen;
+•	verschillende soorten computers beschrijven;
+•	het verschil tussen machinetaal, assembleertaal en hogere programmeertalen uitleggen;
+•	de functie van het werkgeheugen en opslag uitleggen;
+•	de begrippen RAM, cache, ROM, PROM, EPROM en EEPROM verklaren;
+•	het verschil tussen de soorten cache uitleggen;
+•	de werking van magnetische, optische en elektronische opslag uitleggen;
+•	de verschillende randapparaten omschrijven en aangeven hoe ze werken.
+•	de verschillende soorten gebruikers van een operating system beschrijven;
+•	beschrijven welke taken een operating system vervult;
+•	uitleggen wat het verschil is tussen identificatie en authenticatie;
+•	de rol van het operating system beschrijven bij het uitvoeren van toepassingen;
+•	de rol van het operating system beschrijven bij het beheer van gegevens;
+•	beschrijven welke veiligheidsrisico’s er zijn rond het operating system, de toepassingen en de gegevens, en hoe ik die kan verkleinen;
+Gebruikersinterfaces
+•	weet ik wat het vakgebied Mens-Machine Interactie (MMI) inhoudt;
+•	weet ik wat een Graphical User Interface (GUI) is;
+•	kan ik verschillende typen interfaces beschrijven;
+•	kan ik uitleggen waarom een gebruikersinterface gebruiksvriendelijk moet zijn;
+•	ben ik mij ervan bewust, dat gebruikers van een interface verschillende verwachtingspatronen kunnen hebben;
+•	weet ik welke aspecten een rol spelen bij het ontwerpen van de interface van een app;
+•	kan ik de verschillende fasen van een ontwerpproces beschrijven;
+•	weet ik wat bedoeld wordt met iteratie;
+•	kan ik de begrippen probleemstelling, use case, use case diagram, taakmodel, gebruikersprofiel, persona en requirements uitleggen en gebruiken;
+•	kan ik zelf een use case diagram en een taakmodel ontwerpen;
+•	kan ik een gebruikersprofiel opstellen en persona’s schrijven;
+•	weet ik wat bedoeld wordt met het SMART formuleren van doelen/eisen;
+•	weet ik wat een metafoor en een mentaal model is;
+•	weet ik waar ik op moet letten bij het gebruik van kleuren in een interface;
+•	weet ik wat bedoeld wordt met typografie;
+•	weet ik hoe ik storyboards moet maken;
+•	weet ik wat een detailontwerp is;
+•	kan ik een scenario schrijven;
+•	kan ik aangeven op welke regels ik moet letten bij het ontwerpen van een goede interface.
+Scrum
+•	kan ik uitleggen wat er bedoeld wordt met Software Engineering;
+•	kan ik een aantal kenmerken noemen die van toepassing zijn op het vakgebied Software Engineering;
+•	kan ik uitleggen waar de term Scrum vandaan komt;
+•	weet ik wat een iteratie is;
+•	weet ik wat wordt bedoeld met het Scrum team;
+•	weet ik wat een Product Owner is en wat zijn/haar taken zijn;
+•	weet ik wat een Scrum Master is en wat zijn/haar taken zijn;
+•	kan ik uitleggen wat een ontwikkelteam is;
+•	weet ik wat de taken zijn van het ontwikkelteam;
+•	weet ik wat een Product Backlog is;
+•	weet ik wat wordt bedoeld met de Definition of Done;
+•	weet ik wat een Sprint Backlog is;
+•	kan ik uitleggen wat Product Backlog Items zijn;
+•	weet ik wat wordt bedoeld met de velocity van het ontwikkelteam;
+•	kan ik uitleggen wat wordt bedoeld met de Backlog Refinement;
+•	kan ik uitleggen waarvoor Burndown Charts gebruikt worden;
+•	weet ik het verschil tussen de Release Burndown Chart en de Sprint Burndown Chart;
+•	kan ik uitleggen waarvoor een Scrum bord wordt gebruikt;
+•	kan ik uitleggen wat de functie is van de Sprint Planning Meeting;
+•	weet ik wat een Daily Scrum is;
+•	weet ik wat het verschil is tussen een Sprint Review en een Sprint Retrospective;
+•	kan ik toelichten welke principes van Scrum bij het ontwikkelen van software worden toegepast.
+
+HTML, CSS en Javascript
+•	Een sjabloon maken voor een HTML5-document;
+•	HTML-code valideren met de validator van W3C;
+•	Uitleggen wat het verschil is tussen elementen en attributen;
+•	Kopteksten en alinea’s maken in HTML;
+•	Een afbeelding opnemen in een webpagina;
+•	Geordende en ongeordende lijsten maken in HTML;
+•	Verwijzingen maken in HTML;
+•	Een tabel maken in HTML;
+•	Uitleggen welke nieuwe structuurelementen in HTML5 worden gebruikt;
+•	Gebruik maken van CSS-regels voor de opmaak van webpagina’s;
+•	Een externe stylesheet koppelen aan een HTML-bestand;
+•	Eigenschappen van lettertypen en tekst in CSS beschrijven;
+•	Uitleggen waarvoor het box model wordt gebruikt;
+•	Elementen positioneren met CSS;
+•	Een menu maken in HTML en CSS;
+•	Uitleggen waarvoor JavaScript gebruikt wordt;
+•	Een stukje JavaScript-code schrijven;
+•	Uitleggen wat het verschil is tussen een statement, een variabele, een functie en een object in JavaScript;
+•	Uitleggen waarvoor canvas wordt gebruikt.
+Elementaire bewerkingen
+•	getallen van het binaire stelsel naar het decimaal stelsel omzetten;
+•	getallen van het decimaal stelsel naar het binaire stelsel omzetten;
+•	rekenen met binaire getallen;
+•	getallen van het hexadecimaal stelsel naar het decimaal stelsel omzetten;
+•	getallen van het decimaal stelsel naar het hexadecimaal stelsel omzetten;
+•	de functie uitleggen van de logische poorten AND, OR, NOT en XOR;
+•	de waarheidstabellen bij logische poorten invullen;
+•	de waarheidstabel van een eenvoudige schakeling invullen;
+•	de werking van een vergelijker uitleggen;
+•	de werking van een éénbits opteller (half adder) uitleggen;
+•	de werking van een full adder uitleggen;
+•	een tweebits opteller bouwen.
+Security
+•	kan ik aangeven wat het begrip security inhoudt;
+•	kan ik verschillende vormen van security onderscheiden;
+•	kan ik diverse typen cookies onderscheiden;
+•	ken ik de voor- en nadelen van cookies;
+•	ken ik het verschil tussen HTTP en HTTPS;
+•	weet ik welke vormen spam kan aannemen;
+•	weet ik welke juridische gevolgen het overtreden van copyrightregels heeft;
+•	kan ik aangeven wat plagiaat is en hoe je dat moet vermijden;
+•	weet ik hoe om te gaan met Creative Commons afspraken;
+•	ken ik het verschil tussen legaal en illegaal downloaden;
+•	ken ik het verschil tussen computervirussen en –wormen;
+•	weet ik welke rol de computerpoorten spelen in verband met hack-aanvallen;
+•	weet ik wat een botnet is;
+•	weet ik hoe een DDoS-aanval werkt;
+•	weet ik hoe je je eigen website tegen hackers kunt beschermen;
+•	weet ik hoe je op een veilige manier de toegang tot informatiesystemen kan regelen.
+Cryptografie
+•	weet ik wat steganografie is en kan ik daar enkele voorbeelden van geven;
+•	weet ik wat cryptografie is;
+•	weet ik het verschil tussen cijfer en code;
+•	weet ik wat een transpositiecijfer en een substitutiecijfer is;
+•	kan ik de Caesarversleuteling uitleggen en toepassen;
+•	kan ik uitleggen dat Caesarversleuteling een vorm van modulorekening in zich heeft;
+•	kan ik de verbeterde versie van de Caesarversleuteling uitleggen en toepassen;
+•	kan ik frequentieanalyse uitleggen en toepassen;
+•	weet ik het verschil tussen monoalfabetische substitutie en polyalfabetische substitutie;
+•	kan ik de versleuteling van de Vigenère uitleggen en toepassen;
+•	kan ik de ontcijferingsmethode van de Babbage uitleggen en toepassen;
+•	weet ik voorbeelden van mechanische encryptie;
+•	kan ik het verband tussen nieuwe communicatiemiddelen en cryptografie uitleggen;
+•	weet ik voorbeelden van cryptografie uit de Eerste Wereldoorlog;
+•	kan ik de werking van de Enigma uitleggen;
+•	kan ik uitleggen hoe de Enigma gekraakt werd.
+•	weet ik de verschillen tussen traditionele cryptografie en digitale cryptografie;
+•	kan ik een XOR-versleuteling uitleggen en toepassen;
+•	kan ik DES uitleggen en aangeven waar de zwakte in zit;
+•	weet ik waarom AES een beter algoritme is dan DES;
+•	weet ik het verschil tussen symmetrische en asymmetrische cryptografie;
+•	weet ik hoe Diffie en Helmann het probleem van de sleuteldistributie oplosten;
+•	weet ik wat public key cryptografie inhoudt;
+•	kan ik het RSA-algoritme uitleggen;
+•	weet ik waarom RSA een populair algoritme is;
+•	weet ik hoe PGP is ontstaan;
+•	kan ik uitleggen hoe het PGP-algoritme werkt;
+•	kan ik uitleggen hoe de man-in-the-middle-attack-werkt;
+•	weet ik het verschil tussen een encryptiefunctie en een hashfunctie;
+•	kan ik toepassingen van hashfuncties noemen.
+Databases
+•	kan ik aangeven wat het verschil is tussen gestructureerde en ongestructureerde data;
+•	kan ik uitleggen wat een databasemanagement system en een database system is;
+•	kan ik aangeven wat het verschil is tussen een relationele database en een NoSQL database;
+•	weet ik wat een relationele database is;
+•	ken ik de begrippen redundantie en inconsistentie;
+•	weet ik wat een NoSQL database is;
+•	ken ik de begrippen sharding en replication;
+•	weet ik waarvoor een strokendiagram gebruikt wordt;
+•	kan ik eenvoudige selecties uit enkele tabellen in een database maken met SQL;
+•	kan ik eenvoudige selecties maken uit een database door tabellen te combineren;
+•	kan ik functies gebruiken in SQL;
+•	kan ik rijen op basis van overeenkomsten groeperen in SQL;
+•	kan ik omgaan met subqueries;
+•	kan ik in een bestaande database gegevens toevoegen en / of verwijderen.
+PHP
+•	kan ik uitleggen wat een scriptingtaal is;
+•	kan ik het verschil uitleggen tussen een client-side en een server-side scriptingtaal;
+•	kan ik de basis van PHP toepassen;
+•	kan ik uitleggen wat de functie is van echo;
+•	weet ik hoe ik PHP-code van commentaar kan voorzien;
+•	weet ik hoe variabelen worden gebruikt in PHP;
+•	kan ik werken met functies en arrays;
+•	kan ik diverse soorten formulieren gebruiken;
+•	weet ik het verschil tussen get en post;
+•	kan ik gegevens uit een database op het scherm tonen;
+•	kan ik een database opzetten en bijhouden met phpMyAdmin;
+•	kan ik gegevens via scripts met PHP en MySQL in tabellen invoeren, updaten en verwijderen;
+•	kan ik een bestaande database importeren met phpMyAdmin;
+•	weet ik wat sessies zijn en waarvoor sessies worden gebruikt;
+•	kan ik een formulier maken waarmee kan worden ingelogd;
+•	kan ik eenvoudige webapplicaties maken.
+[Aanvullende leerdoelen]
+•	Ik kan variabelen en datatypes gebruiken in PHP.
+•	Ik kan strings samenvoegen en bewerken.
+•	Ik kan selecties met if, elseif en else toepassen.
+•	Ik kan iteraties met for, while en foreach toepassen.
+•	Ik kan arrays aanmaken, uitlezen en aanpassen.
+•	Ik kan functies schrijven met parameters en returnwaarden.
+•	Ik kan gegevens uit webformulieren verwerken en valideren.
+•	Ik kan PHP-code lezen, de uitvoer voorspellen en fouten verbeteren.
+
+Grondslagen
+•	weet ik dat informatie uit vormen bestaat en een manier om die vormen betekenis te geven;
+•	weet ik wat het verschil is tussen representeren en interpreteren;
+•	weet ik wat wordt verstaan onder een vorm;
+•	kan ik voorbeelden geven van fysieke dragers voor verschillende vormen;
+•	weet ik dat het verband tussen een vorm en een betekenis een kwestie van afspraak (conventie) is;
+•	kan ik uitleggen waarom sommige vormen handiger zijn om mee te werken dan andere vormen;
+•	weet ik het verschil tussen een analoge en een digitale vorm;
+•	weet ik wat discrete waarden zijn;
+•	kan ik uitleggen wat een symbolische vorm is;
+•	weet ik wat een elementaire symbolische vorm is;
+•	kan ik een definitie geven van informatie;
+•	kan ik uitleggen wat wordt bedoeld met “informatie stuurt”;
+•	kan ik toelichten wat het verschil is tussen informatie en data;
+•	weet ik wat een informatieproces is;
+•	weet ik dat een vorm statisch en een informatieproces dynamisch is;
+•	weet ik wat bij informatica met een boom bedoeld wordt;
+•	kan ik uitleggen wat wordt bedoeld met een recursieve structuur;
+•	kan ik de verschillende niveaus in een boom onderscheiden;
+•	kan ik voorbeelden geven van boomstructuren;
+•	weet ik wat bedoeld wordt met paden in een boom;
+•	weet ik wat een binaire zoekboom is;
+•	weet ik wat een ontleedboom is;
+•	weet ik wat bij informatica met rekenen bedoeld wordt;
+•	kan ik uitleggen wat een algoritme is;
+•	weet ik wat cellulaire automaten zijn;
+•	weet ik wat het verschil is tussen een ééndimensionale – en een tweedimensionale cellulaire automaat;
+•	weet ik wat wordt bedoeld met rule 110;
+•	kan ik de onderdelen van een eindige automaat benoemen;
+•	weet ik wat lineair en binair zoeken is;
+•	weet ik wat het verschil tussen map en reduce is;
+•	weet ik waarvoor grammatica’s gebruikt worden;
+•	weet ik wat herschrijfregels en syntaxdiagrammen zijn.
+AI
+• weet ik hoe het programma NetLogo werkt;
+• kan ik een beschrijving geven van de begrippen view, monitor en plots;
+• kan ik omschrijven wat agents (agenten) zijn;
+• kan ik uitleggen wat een patch, een turtle en een observer is;
+• kan ik uitleggen wat het hatch-commando doet;
+• kan ik uitleggen wat we onder globale variabelen verstaan;
+• kan ik uitleggen wat recursieve procedures doen;
+• kan ik toelichten wat we verstaan onder AI;
+• kan ik uitleggen wat een goed en minder goed model is;
+• kan ik het verschil tussen een domme en een slimme omgeving toelichten;
+• kan ik in NetLogo zelf code schrijven.
+
+Python
+[Aanvullende leerdoelen]
+•	Ik kan variabelen en datatypes gebruiken in Python.
+•	Ik kan strings bewerken en slicing toepassen.
+•	Ik kan selecties en iteraties toepassen.
+•	Ik kan lijsten, dictionaries, tuples en sets gebruiken.
+•	Ik kan uitleggen hoe stacks en queues werken.
+•	Ik kan functies schrijven met parameters en returnwaarden.
+•	Ik kan gegevens uit tekstbestanden lezen en opslaan.
+•	Ik kan het imperatieve programmeerparadigma uitleggen en toepassen.
+•	Ik kan een programma procedureel structureren met functies.
+•	Ik kan de verschillen tussen programmeerparadigma’s uitleggen.
+•	Ik kan klassen en objecten gebruiken.
+•	Ik kan attributen, methoden en constructors toepassen.
+•	Ik kan encapsulatie en overerving uitleggen en toepassen.
+•	Ik kan Python-code lezen, de uitvoer voorspellen en fouten verbeteren.
+
+Communicatie en netwerken
+[Lesmethode – verplaatst uit Computerarchitectuur]
+•	enkele ontwikkelingen en trends beschrijven;
+•	de rol van het internet in de samenleving beschrijven;
+•	enkele toepassingen beschrijven die gebaseerd zijn op internettechnologie;
+•	het belang uitleggen van het internet als protocol voor communicatietoepassingen;
+•	het 2 lagen model uitleggen;
+•	de rol van het IP-protocol beschrijven;
+•	de rol van de transportlaag beschrijven.
+[Aanvullende leerdoelen]
+•	Ik kan uitleggen hoe gegevens over een netwerk worden verstuurd.
+•	Ik kan de functie van IP-adressen uitleggen.
+•	Ik kan de werking van DNS uitleggen.
+•	Ik kan het verschil tussen TCP en UDP uitleggen.
+•	Ik kan de functie van een router en een switch uitleggen.
+•	Ik kan uitleggen hoe netwerkprotocollen samenwerken.
+•	Ik kan eenvoudige netwerkproblemen analyseren.
+•	Ik kan uitleggen hoe gegevens in pakketten worden verzonden.
+
+I-les
+[Aanvullende leerdoelen]
+•	Ik kan informaticabegrippen in mijn eigen woorden uitleggen.
+•	Ik kan vakinhoudelijke informatie logisch structureren.
+•	Ik kan theorie verduidelijken met relevante voorbeelden.
+•	Ik kan klasgenoten actief betrekken bij een presentatie.
+•	Ik kan vakinhoudelijke vragen beantwoorden.
+•	Ik kan ontvangen feedback gebruiken om mijn presentatie te verbeteren.

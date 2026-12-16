@@ -1,0 +1,401 @@
+﻿reflectie_id;thema;reflectie;label
+R0001;PHP;Een functie met return lukt zelfstandig;Begrip
+R0002;Gebruikersinterfaces;Ik ga de contrasten van mijn interface controleren bij de opdracht op mijn laptop.;Vervolgactie
+R0003;Elementaire bewerkingen;Een extra voorbeeld van binair optellen zou helpen in het tweede voorbeeld.;Hulpvraag
+R0004;Elementaire bewerkingen;Ik oefen met waarheidstabellen;Vervolgactie
+R0005;Databases;Met de gegevens uit de oefening: ik schrijf een query om gegevens toe te voegen.;Vervolgactie
+R0006;Databases;Ik weet niet wanneer HAVING nodig is;Leerprobleem
+R0007;Security;Ik maak een overzicht van malwaretypen;Vervolgactie
+R0008;HTML, CSS en JavaScript;Het box model is duidelijk;Begrip
+R0009;PHP;De foreach lus geeft niet de juiste uitvoer bij een nieuwe opdracht over dit onderwerp.;Leerprobleem
+R0010;Grondslagen;Kunt u een syntaxdiagram toelichten?;Hulpvraag
+R0011;Security;Ik zoek uit welke licentie mijn afbeelding heeft bij de oefening op papier.;Vervolgactie
+R0012;AI en NetLogo;Ik kan een model met sliders aanpassen met de opdracht die ik thuis heb bekeken.;Begrip
+R0013;Informatica in de samenleving;Wie kan de niveaus van woningautomatisering toelichten bij de voorbeelden in het boek?;Hulpvraag
+R0014;Python;Kunt u mijn klasse nakijken?;Hulpvraag
+R0015;Python;Vanavond test ik mijn functie met andere waarden bij de opdracht van gisteren.;Vervolgactie
+R0016;Communicatie en netwerken;Kunt u een DNS aanvraag tekenen?;Hulpvraag
+R0017;Informatica in de samenleving;Vanavond maak ik een overzicht van de protocollen bij de tweede helft van de opdracht.;Vervolgactie
+R0018;Cryptografie;Ik ga de stappen van Vigenère opschrijven;Vervolgactie
+R0019;Scrum;De rol van de Scrum Master is duidelijk in het tweede voorbeeld.;Begrip
+R0020;Computerarchitectuur;Tijdens het practicum: het verschil tussen machinetaal en hogere talen lukt.;Begrip
+R0021;PHP;Ik oefen met associatieve arrays;Vervolgactie
+R0022;Security;Het nut van authenticatie is duidelijk;Begrip
+R0023;PHP;Ik kan een array doorlopen;Begrip
+R0024;Gebruikersinterfaces;Ik snap het nut van iteratief ontwerpen;Begrip
+R0025;Informatieverwerkende systemen;Ik twijfel over wat als invoer telt. Vooral wanneer de vraag anders is geformuleerd dan in het boek weet ik niet goed wat er precies van mij verwacht wordt.;Leerprobleem
+R0026;Computerarchitectuur;Ik maak kaartjes voor de geheugentypen;Vervolgactie
+R0027;Cryptografie;De rol van de publieke sleutel is duidelijk. Ik kan ook in mijn eigen woorden uitleggen hoe het werkt en heb daar de uitleg uit de methode niet meer bij nodig.;Begrip
+R0028;Informatieverwerkende systemen;Bij de kassa herken ik de verwerking. Bij de oefening van vandaag kon ik mijn antwoord onderbouwen zonder dat iemand mij de stappen hoefde voor te zeggen.;Begrip
+R0029;Communicatie en netwerken;Een voorbeeld van pakketverkeer zou helpen;Hulpvraag
+R0030;Communicatie en netwerken;Vanavond herhaal ik het tweelagenmodel;Vervolgactie
+R0031;PHP;De sessie verdwijnt onverwacht;Leerprobleem
+R0032;PHP;Ik weet hoe een sessie werkt;Begrip
+R0033;Databases;Ik maak een schema van de relaties bij het oefenen met een klasgenoot.;Vervolgactie
+R0034;Cryptografie;Graag uitleg over sleuteldistributie;Hulpvraag
+R0035;Computerarchitectuur;Ik verwissel ROM en RAM;Leerprobleem
+R0036;Informatica in de samenleving;Privacywetgeving vind ik ingewikkeld;Leerprobleem
+R0037;Communicatie en netwerken;Bij de laatste opdracht: ik weet waarom IP adressen nodig zijn.;Begrip
+R0038;Grondslagen;In het voorbeeld dat we samen bekeken: het verschil tussen data en informatie is helder.;Begrip
+R0039;Computerarchitectuur;De verschillende opslagtechnieken lopen door elkaar;Leerprobleem
+R0040;Databases;Vanavond test ik GROUP BY met andere gegevens met een ander voorbeeld dan in de uitleg.;Vervolgactie
+R0041;I-les;Ik weet niet hoe ik de klas actief krijg. Vooral wanneer de vraag anders is geformuleerd dan in het boek weet ik niet goed wat er precies van mij verwacht wordt.;Leerprobleem
+R0042;Grondslagen;Graag uitleg over een ontleedboom;Hulpvraag
+R0043;Databases;Ik verwar een primaire en vreemde sleutel tijdens het werken in de les.;Leerprobleem
+R0044;I-les;Met de gegevens uit de oefening: mijn interactieve opdracht kan ik zelfstandig begeleiden.;Begrip
+R0045;Informatica in de samenleving;Een embedded systeem herken ik nu;Begrip
+R0046;Python;Ik krijg steeds een indexfout;Leerprobleem
+R0047;Databases;Zou u een voorbeeld met COUNT kunnen geven met de opdracht die ik thuis heb bekeken?;Hulpvraag
+R0048;Scrum;Ik snap het verschil tussen de twee backlogs. Als ik een ander voorbeeld krijg kan ik dezelfde kennis gebruiken en uitleggen waarom mijn antwoord klopt.;Begrip
+R0049;AI en NetLogo;Ik oefen met observer commando's;Vervolgactie
+R0050;HTML, CSS en JavaScript;Vanavond maak ik een eenvoudige klikfunctie;Vervolgactie
+R0051;Security;Ik verwar een sessiecookie met een trackingcookie tijdens het oefenen thuis.;Leerprobleem
+R0052;Computerarchitectuur;Ik teken de onderdelen van een computer uit. Ik pak hiervoor mijn aantekeningen en de opdrachten uit de methode erbij en werk het onderdeel in kleine stappen uit.;Vervolgactie
+R0053;Python;Ik maak morgen een test met een lege lijst bij het laatste onderdeel van de les.;Vervolgactie
+R0054;Informatica in de samenleving;Mijn aantekeningen over privacy ga ik ordenen. Aan het einde kijk ik mijn eigen uitwerking nog een keer na en schrijf ik de belangrijkste punten op een apart blad.;Vervolgactie
+R0055;Databases;Mijn JOIN levert te veel rijen op;Leerprobleem
+R0056;Elementaire bewerkingen;Binair naar decimaal omrekenen lukt;Begrip
+R0057;Cryptografie;Ik heb uitleg nodig over hashfuncties;Hulpvraag
+R0058;Gebruikersinterfaces;Ik kan eisen SMART formuleren;Begrip
+R0059;Communicatie en netwerken;Ik ga een netwerkprobleem stap voor stap onderzoeken in de opdracht die we kregen.;Vervolgactie
+R0060;Python;Ik weet niet waarom de lus blijft draaien. Ik heb de uitleg nog eens gelezen maar het verband tussen de verschillende onderdelen blijft voor mij onduidelijk.;Leerprobleem
+R0061;Gebruikersinterfaces;Hoe kan ik feedback op mijn persona krijgen bij het oefenen met een klasgenoot?;Hulpvraag
+R0062;I-les;De presentatie heeft volgens mij geen duidelijke opbouw bij de opdracht van gisteren.;Leerprobleem
+R0063;Informatica in de samenleving;Ik kan een sensor van een actuator onderscheiden tijdens het werken met mijn groep.;Begrip
+R0064;Gebruikersinterfaces;Mijn use case diagram kan ik zelfstandig maken met een ander voorbeeld dan in de uitleg.;Begrip
+R0065;Security;De rol van poorten bij beveiliging snap ik niet. Tijdens de oefening kwam ik telkens op een ander antwoord uit en ik kan niet aanwijzen waar mijn redenering fout gaat.;Leerprobleem
+R0066;Informatica in de samenleving;Ik verwar ambient intelligence met ubiquitous computing;Leerprobleem
+R0067;Python;Een functie met parameters schrijven gaat goed;Begrip
+R0068;HTML, CSS en JavaScript;Mijn tabel heeft ongelijke kolommen;Leerprobleem
+R0069;HTML, CSS en JavaScript;Ik haal padding en margin door elkaar;Leerprobleem
+R0070;HTML, CSS en JavaScript;Mijn links werken zonder hulp;Begrip
+R0071;PHP;Ik kan formuliergegevens verwerken;Begrip
+R0072;Python;Bij de voorbeelden in het boek: ik verwar een tuple en een lijst.;Leerprobleem
+R0073;Informatieverwerkende systemen;Het verschil tussen data en informatie ontgaat me bij de uitleg van dit hoofdstuk.;Leerprobleem
+R0074;Computerarchitectuur;Ik heb behoefte aan uitleg over machinetaal bij het laatste onderdeel van de les.;Hulpvraag
+R0075;Python;Ik schrijf morgen een kleine klasse;Vervolgactie
+R0076;Python;Bij de voorbeelden in het boek: ik maak een programma dat een tekstbestand leest.;Vervolgactie
+R0077;Grondslagen;Ik verwar toestanden en overgangen;Leerprobleem
+R0078;Computerarchitectuur;Graag een voorbeeld van een taak van het OS. Ik zou graag van iemand horen waarop ik precies moet letten bij een opdracht waarin dit onderwerp op een nieuwe manier terugkomt.;Hulpvraag
+R0079;Elementaire bewerkingen;Ik maak straks vijf binaire sommen;Vervolgactie
+R0080;Gebruikersinterfaces;Bij het onderdeel van deze week: een voorbeeld van een SMART eis zou helpen.;Hulpvraag
+R0081;Elementaire bewerkingen;Mijn waarheidstabel heeft steeds een fout;Leerprobleem
+R0082;HTML, CSS en JavaScript;Een externe stylesheet koppelen lukt;Begrip
+R0083;Python;Tijdens de voorbereiding van de les: met een for loop kan ik alle elementen afgaan.;Begrip
+R0084;Databases;Ik herken redundantie in een tabel;Begrip
+R0085;Databases;Een SELECT query schrijf ik zelfstandig;Begrip
+R0086;Gebruikersinterfaces;Het verschil tussen persona en gebruikersprofiel is helder bij het oefenen met een klasgenoot.;Begrip
+R0087;Scrum;De rol van de Product Owner blijft vaag bij de tweede helft van de opdracht.;Leerprobleem
+R0088;Cryptografie;Ik verwar de publieke en private sleutel;Leerprobleem
+R0089;Informatica in de samenleving;Graag uitleg over het verschil tussen Zigbee en wifi. Een korte uitleg met een concreet voorbeeld uit een opdracht zou voor mij nuttiger zijn dan alleen de definitie uit de methode.;Hulpvraag
+R0090;Cryptografie;Tijdens het practicum van vandaag: een schema van asymmetrische encryptie zou helpen.;Hulpvraag
+R0091;PHP;Zou u het verschil tussen isset en empty kunnen toelichten? Ik zou graag van iemand horen waarop ik precies moet letten bij een opdracht waarin dit onderwerp op een andere manier terugkomt.;Hulpvraag
+R0092;Databases;De groepering in mijn query klopt niet;Leerprobleem
+R0093;Python;Overerving is me nog niet duidelijk;Leerprobleem
+R0094;Elementaire bewerkingen;Ik controleer mijn schakeling met alle invoercombinaties;Vervolgactie
+R0095;Elementaire bewerkingen;Ik ga de machten van twee herhalen. Daar neem ik thuis even de tijd voor zodat ik bij het volgende lesuur een eigen uitgewerkt voorbeeld bij me heb.;Vervolgactie
+R0096;Gebruikersinterfaces;Vanavond werk ik het storyboard af;Vervolgactie
+R0097;Gebruikersinterfaces;Ik zou uitleg over taakmodellen willen;Hulpvraag
+R0098;Communicatie en netwerken;Ik kan de rol van de transportlaag uitleggen. Ook als de vraag net anders wordt gesteld dan tijdens het oefenen weet ik wat ermee bedoeld wordt en hoe ik moet beginnen.;Begrip
+R0099;AI en NetLogo;Ik test morgen verschillende startpopulaties;Vervolgactie
+R0100;Security;Ik herken verschillende soorten cookies;Begrip
+R0101;Scrum;Ik weet waarvoor de daily dient;Begrip
+R0102;Elementaire bewerkingen;Wie kan de XOR poort toelichten?;Hulpvraag
+R0103;Communicatie en netwerken;Ik zoek de functie van DNS op;Vervolgactie
+R0104;Grondslagen;Ik heb behoefte aan uitleg over cellulaire automaten bij de laatste paar vragen.;Hulpvraag
+R0105;Databases;Het verwijderen van een rij met DELETE lukt. Bij de oefening van vandaag kon ik mijn antwoord onderbouwen zonder dat iemand mij de stappen hoefde voor te zeggen.;Begrip
+R0106;Security;Kan ik mijn uitleg over spam met u bespreken tijdens het werken in de les?;Hulpvraag
+R0107;Informatieverwerkende systemen;De verwerking in een systeem blijft vaag;Leerprobleem
+R0108;Databases;Ik oefen morgen met drie JOIN queries bij het voorbeeld op het bord.;Vervolgactie
+R0109;HTML, CSS en JavaScript;Morgen bouw ik het menu opnieuw;Vervolgactie
+R0110;Databases;Ik snap waarom primaire sleutels nodig zijn;Begrip
+R0111;Grondslagen;Ik teken morgen een automaat voor een eenvoudig patroon tijdens het werken in de les.;Vervolgactie
+R0112;Communicatie en netwerken;Het verschil tussen TCP en UDP is duidelijk tijdens het zelfstandig werken.;Begrip
+R0113;Cryptografie;Ik zoek toepassingen van hashing op;Vervolgactie
+R0114;Grondslagen;De herschrijfregels blijven onduidelijk;Leerprobleem
+R0115;HTML, CSS en JavaScript;Een voorbeeld met flexbox zou helpen;Hulpvraag
+R0116;Scrum;De sprintplanning kan ik zelf opzetten;Begrip
+R0117;Informatieverwerkende systemen;Bij het voorbeeld uit de presentatie: bij het schema raak ik de draad kwijt.;Leerprobleem
+R0118;PHP;Graag uitleg over sessies;Hulpvraag
+R0119;AI en NetLogo;Vanavond pas ik de energievariabele aan;Vervolgactie
+R0120;Computerarchitectuur;In het voorbeeld dat we samen bekeken: de werking van de CPU ga ik stap voor stap nalopen.;Vervolgactie
+R0121;AI en NetLogo;Een voorbeeld met hatch zou helpen;Hulpvraag
+R0122;Informatieverwerkende systemen;Ik haal zender en ontvanger door elkaar bij de oefeningen van vorige week.;Leerprobleem
+R0123;I-les;Met de voorbeelden uit mijn aantekeningen: ik maak een extra voorbeeld bij de theorie.;Vervolgactie
+R0124;Grondslagen;Ik kan een algoritme in stappen beschrijven bij het laatste onderdeel van de les.;Begrip
+R0125;Scrum;Wie kan ons helpen met het opdelen van taken bij het werken aan mijn eigen opdracht?;Hulpvraag
+R0126;Elementaire bewerkingen;Een eenvoudige schakeling kan ik doorrekenen;Begrip
+R0127;Security;De regels rond Creative Commons vind ik lastig. Bij de voorbeelden tijdens het oefenen lijkt het soms logisch maar zodra ik zelf een nieuwe opdracht krijg raak ik het overzicht kwijt.;Leerprobleem
+R0128;Scrum;Kan iemand de retrospective toelichten?;Hulpvraag
+R0129;Informatieverwerkende systemen;Nog drie systemen indelen;Vervolgactie
+R0130;PHP;Het verschil tussen GET en POST is duidelijk bij de opdracht op mijn laptop.;Begrip
+R0131;Scrum;Bij het onderdeel van deze week: voor de review test ik mijn onderdeel.;Vervolgactie
+R0132;Databases;Ik test morgen een UPDATE op een oefentabel in de oefenopdracht van vandaag.;Vervolgactie
+R0133;Grondslagen;Ik snap wat een recursieve structuur is;Begrip
+R0134;Elementaire bewerkingen;Graag feedback op mijn schakeling;Hulpvraag
+R0135;Python;Mijn functie geeft None terug;Leerprobleem
+R0136;I-les;Bij de laatste opdracht: ik zou feedback van klasgenoten willen krijgen.;Hulpvraag
+R0137;Elementaire bewerkingen;De full adder blijft lastig;Leerprobleem
+R0138;Communicatie en netwerken;Ik snap waarvoor DNS dient;Begrip
+R0139;Security;Wie kan het verschil tussen malwaretypen toelichten?;Hulpvraag
+R0140;Communicatie en netwerken;Ik teken morgen mijn thuisnetwerk;Vervolgactie
+R0141;Python;Een voorbeeld met slicing zou helpen;Hulpvraag
+R0142;Scrum;Ik haal review en retrospective door elkaar;Leerprobleem
+R0143;Security;Vanavond herhaal ik HTTP en HTTPS;Vervolgactie
+R0144;Informatica in de samenleving;Het onderscheid tussen VR en AR lukt;Begrip
+R0145;I-les;"Ik kan de theorie in eigen woorden uitleggen. Het is niet meer alleen iets wat ik uit mijn hoofd ken; ik kan er zelf een passend voorbeeld bij bedenken.";Begrip
+R0146;Python;"Mijn while lus stopt op het juiste moment. Het is niet meer alleen iets wat ik uit mijn hoofd ken; ik kan er zelf een passend voorbeeld bij bedenken.";Begrip
+R0147;Scrum;Ik twijfel welke taken in de sprint horen. Vooral wanneer de vraag anders is geformuleerd dan in het boek weet ik niet goed wat er precies van mij verwacht wordt.;Leerprobleem
+R0148;Cryptografie;Ik weet waarom AES de voorkeur heeft boven DES bij de oefening op papier.;Begrip
+R0149;Gebruikersinterfaces;Ik laat morgen iemand mijn menu uitproberen. Ik pak hiervoor mijn aantekeningen en de opdrachten uit de methode erbij en werk het onderdeel in kleine stappen uit.;Vervolgactie
+R0150;Communicatie en netwerken;Bij het voorbeeld dat ik zelf had gekozen: ik snap de route van een pakket niet.;Leerprobleem
+R0151;Elementaire bewerkingen;Ik verwissel OR en XOR;Leerprobleem
+R0152;Grondslagen;De onderdelen van een eindige automaat herken ik. Ook als de vraag net anders wordt gesteld dan in de les weet ik wat ermee bedoeld wordt en hoe ik moet beginnen.;Begrip
+R0153;Computerarchitectuur;Bij het onderdeel van deze week: de functie van de CPU kan ik uitleggen.;Begrip
+R0154;Scrum;De velocity berekenen lukt niet;Leerprobleem
+R0155;Elementaire bewerkingen;Kunt u een full adder stap voor stap uitleggen tijdens het zelfstandig werken?;Hulpvraag
+R0156;Computerarchitectuur;Mag ik mijn uitleg over RAM laten nakijken tijdens het werken met mijn groep?;Hulpvraag
+R0157;Cryptografie;Met het materiaal uit de les: het verschil tussen substitutie en transpositie vergeet ik.;Leerprobleem
+R0158;Elementaire bewerkingen;Hexadecimale getallen kan ik omzetten;Begrip
+R0159;Elementaire bewerkingen;De half adder snap ik;Begrip
+R0160;AI en NetLogo;Bij het oefenen zonder de uitwerking: het verschil tussen patches en turtles is duidelijk.;Begrip
+R0161;Databases;Mag ik hulp bij het combineren van tabellen bij de opdracht van gisteren?;Hulpvraag
+R0162;Cryptografie;Frequentieanalyse lukt bij een eenvoudige tekst;Begrip
+R0163;AI en NetLogo;Graag feedback op mijn model;Hulpvraag
+R0164;Grondslagen;Ik vergelijk twee zoekalgoritmen;Vervolgactie
+R0165;Computerarchitectuur;Kunt u voordoen hoe een instructie wordt uitgevoerd? Een korte uitleg met een concreet voorbeeld uit een opdracht zou voor mij nuttiger zijn dan alleen de definitie uit de methode.;Hulpvraag
+R0166;HTML, CSS en JavaScript;Het verschil tussen een attribuut en element blijft lastig. De losse begrippen herken ik wel in mijn aantekeningen maar ik krijg ze nog niet goed met elkaar in verband gebracht.;Leerprobleem
+R0167;Security;Ik weet waarom een back-up belangrijk is bij de laatste paar vragen.;Begrip
+R0168;Gebruikersinterfaces;Wilt u naar mijn wireframe kijken?;Hulpvraag
+R0169;Informatieverwerkende systemen;Geen idee wanneer iets een informatiesysteem is;Leerprobleem
+R0170;Communicatie en netwerken;Ik heb uitleg nodig over de transportlaag;Hulpvraag
+R0171;Security;Ik weet niet hoe een botnet ontstaat;Leerprobleem
+R0172;I-les;Ik raak de draad kwijt tijdens het uitleggen bij de laatste paar vragen.;Leerprobleem
+R0173;Grondslagen;Ik ga een boomstructuur uitwerken;Vervolgactie
+R0174;Informatieverwerkende systemen;Thuis teken ik het schema van een geldautomaat tijdens het zelfstandig werken.;Vervolgactie
+R0175;I-les;Het lukt me om vragen van klasgenoten te beantwoorden bij de verwerking van de theorie.;Begrip
+R0176;Grondslagen;Ik kan lineair en binair zoeken onderscheiden tijdens het oefenen thuis.;Begrip
+R0177;Security;Bij de laatste opdracht: ik haal identificatie en authenticatie door elkaar.;Leerprobleem
+R0178;PHP;Mag ik feedback op mijn validatie?;Hulpvraag
+R0179;HTML, CSS en JavaScript;Mijn CSS ga ik in een apart bestand zetten met de opdracht die ik thuis heb bekeken.;Vervolgactie
+R0180;PHP;Kunt u mijn formuliercode bekijken?;Hulpvraag
+R0181;PHP;Ik heb hulp nodig bij het koppelen van PHP aan MySQL. Het zou fijn zijn als er bij dit onderwerp ook een oefening met een toelichting op de tussenstappen beschikbaar komt.;Hulpvraag
+R0182;Gebruikersinterfaces;Kan iemand mijn use case diagram controleren in de opdracht die we kregen?;Hulpvraag
+R0183;AI en NetLogo;Ik weet hoe agents met hun omgeving omgaan in de opdracht die we kregen.;Begrip
+R0184;PHP;Een voorbeeld met return zou helpen;Hulpvraag
+R0185;Python;Een voorbeeld van een stack in Python zou welkom zijn met een ander voorbeeld dan in de uitleg.;Hulpvraag
+R0186;Informatica in de samenleving;Waarom een apparaat niet altijd IoT is blijft lastig bij de opdrachten in de methode.;Leerprobleem
+R0187;Scrum;Bij de volgende daily benoem ik mijn blokkades. Aan het einde kijk ik mijn eigen uitwerking nog een keer na en schrijf ik de belangrijkste punten op een apart blad.;Vervolgactie
+R0188;HTML, CSS en JavaScript;Wilt u mijn CSS bekijken?;Hulpvraag
+R0189;Python;Graag uitleg over returnwaarden;Hulpvraag
+R0190;Databases;Ik ga mijn tabellen normaliseren;Vervolgactie
+R0191;AI en NetLogo;Ik verwar lokale en globale variabelen;Leerprobleem
+R0192;Security;Ik snap het verschil tussen een worm en een virus bij een nieuwe opdracht over dit onderwerp.;Begrip
+R0193;Scrum;Onze backlog is voor mij onoverzichtelijk;Leerprobleem
+R0194;Communicatie en netwerken;Ik verwar een IP adres met een domeinnaam. Ik heb de uitleg nog eens gelezen maar het verband tussen de verschillende onderdelen blijft voor mij onduidelijk.;Leerprobleem
+R0195;Security;Mag ik een voorbeeld van een trackingcookie zien bij de opdracht op mijn laptop?;Hulpvraag
+R0196;Python;Ik kan een tekstbestand openen;Begrip
+R0197;Python;Ik herhaal de verschillen tussen paradigma's;Vervolgactie
+R0198;Python;Slicing lukt zonder voorbeeld;Begrip
+R0199;Python;Ik zou feedback op mijn programmastructuur willen bij de oefeningen van vorige week.;Hulpvraag
+R0200;PHP;Ik test straks mijn formulier met lege invoer. Ik reserveer hier vanavond een kwartier voor en gebruik daarbij ook een andere oefening dan degene die we tijdens het oefenen hebben gemaakt.;Vervolgactie
+R0201;Computerarchitectuur;De werking van de bus is me nog onduidelijk tijdens het zelfstandig werken.;Leerprobleem
+R0202;Grondslagen;Vanavond herhaal ik de herschrijfregels;Vervolgactie
+R0203;Databases;Ik herhaal de SQL functies;Vervolgactie
+R0204;Databases;Graag feedback op mijn tabelontwerp;Hulpvraag
+R0205;Computerarchitectuur;Morgen oefen ik met het basisschema;Vervolgactie
+R0206;Informatica in de samenleving;Ik vergelijk morgen twee slimme apparaten;Vervolgactie
+R0207;I-les;Bij het oefenen zonder de uitwerking: ik ga twee vragen voor de klas bedenken.;Vervolgactie
+R0208;HTML, CSS en JavaScript;Ik kan zelf een tabel maken;Begrip
+R0209;Security;Ik kan HTTP en HTTPS onderscheiden;Begrip
+R0210;Cryptografie;Wie kan mijn Caesarberekening nakijken?;Hulpvraag
+R0211;PHP;Tijdens de voorbereiding van de les: ik ga mijn code voorzien van commentaar.;Vervolgactie
+R0212;Cryptografie;Een Caesarversleuteling kan ik toepassen;Begrip
+R0213;PHP;Wie kan mijn foreach lus controleren?;Hulpvraag
+R0214;AI en NetLogo;Ik zou uitleg over agentgedrag willen;Hulpvraag
+R0215;Informatieverwerkende systemen;Ik zou uitleg over gegevensopslag willen;Hulpvraag
+R0216;Cryptografie;Kunt u een Vigenère voorbeeld voordoen?;Hulpvraag
+R0217;HTML, CSS en JavaScript;Ik herken semantische HTML elementen;Begrip
+R0218;Security;Een voorbeeld van Creative Commons zou helpen;Hulpvraag
+R0219;Informatieverwerkende systemen;Tijdens het practicum: morgen herhaal ik de begrippen uit het hoofdstuk.;Vervolgactie
+R0220;Informatieverwerkende systemen;Ik zoek voorbeelden van invoerapparaten op;Vervolgactie
+R0221;Elementaire bewerkingen;Ik kan een XOR waarheidstabel invullen;Begrip
+R0222;Databases;"Ik kan rijen groeperen met GROUP BY. Het is niet meer alleen iets wat ik uit mijn hoofd ken; ik kan er zelf een passend voorbeeld bij bedenken.";Begrip
+R0223;Informatieverwerkende systemen;Graag feedback op mijn systeemschema;Hulpvraag
+R0224;Computerarchitectuur;Een tekening van de bus zou helpen bij de verwerking van de theorie.;Hulpvraag
+R0225;Grondslagen;Mag ik een voorbeeld van een eindige automaat zien bij de tweede helft van de opdracht?;Hulpvraag
+R0226;Cryptografie;Ik weet niet hoe de Enigma werkte;Leerprobleem
+R0227;Cryptografie;Mag ik feedback op mijn frequentieanalyse?;Hulpvraag
+R0228;Databases;Het verschil tussen SQL en NoSQL is helder bij het voorbeeld op het bord.;Begrip
+R0229;Gebruikersinterfaces;Ik herschrijf de eisen van mijn app. Aan het einde kijk ik mijn eigen uitwerking nog een keer na en schrijf ik de belangrijkste punten op een apart blad.;Vervolgactie
+R0230;AI en NetLogo;Mijn turtles verdwijnen meteen;Leerprobleem
+R0231;Informatieverwerkende systemen;Data en informatie kan ik onderscheiden;Begrip
+R0232;AI en NetLogo;Wie kan de globale variabelen uitleggen?;Hulpvraag
+R0233;Gebruikersinterfaces;Een scenario schrijven lukt nog niet;Leerprobleem
+R0234;Elementaire bewerkingen;Hex naar decimaal lukt niet zonder voorbeeld. Bij de voorbeelden tijdens het oefenen lijkt het soms logisch maar zodra ik zelf een andere opdracht krijg raak ik het overzicht kwijt.;Leerprobleem
+R0235;Informatieverwerkende systemen;Ik kan invoer en uitvoer aanwijzen;Begrip
+R0236;I-les;Tijdens de voorbereiding van de les: een voorbeeld van een activerende opdracht zou helpen.;Hulpvraag
+R0237;Grondslagen;Een uitwerking van recursie zou helpen;Hulpvraag
+R0238;AI en NetLogo;Wilt u mijn go procedure bekijken?;Hulpvraag
+R0239;Cryptografie;Ik kan een XOR versleuteling uitvoeren;Begrip
+R0240;AI en NetLogo;Recursieve procedures zijn lastig;Leerprobleem
+R0241;Informatica in de samenleving;Ik wil graag uitleg over privacy bij apps. Een korte uitleg met een concreet voorbeeld uit een opdracht zou voor mij nuttiger zijn dan alleen de definitie uit het boek.;Hulpvraag
+R0242;PHP;Morgen schrijf ik een functie voor de berekening. Daar neem ik thuis even de tijd voor zodat ik bij de volgende les een eigen uitgewerkt voorbeeld bij me heb.;Vervolgactie
+R0243;Gebruikersinterfaces;Ik maak een nieuwe persona;Vervolgactie
+R0244;Informatica in de samenleving;Een vergelijking van AR en VR zou fijn zijn bij het voorbeeld op het bord.;Hulpvraag
+R0245;Computerarchitectuur;Ik snap waarom cache snel moet zijn;Begrip
+R0246;Elementaire bewerkingen;Ik weet niet hoe de vergelijker werkt;Leerprobleem
+R0247;PHP;Een string samenvoegen gaat prima;Begrip
+R0248;Elementaire bewerkingen;Morgen teken ik de half adder opnieuw bij een nieuwe opdracht over dit onderwerp.;Vervolgactie
+R0249;Cryptografie;Ik maak een vergelijking van AES en RSA bij het werken aan mijn eigen opdracht.;Vervolgactie
+R0250;Gebruikersinterfaces;Een GUI herken ik meteen;Begrip
+R0251;Elementaire bewerkingen;Mag ik mijn waarheidstabel laten controleren?;Hulpvraag
+R0252;PHP;Tijdens de voorbereiding van de les: de controle op lege invoer werkt bij mij niet.;Leerprobleem
+R0253;Informatica in de samenleving;De rol van domotica is duidelijk;Begrip
+R0254;Databases;Mijn subquery geeft meer dan één waarde terug bij het werken aan mijn eigen opdracht.;Leerprobleem
+R0255;HTML, CSS en JavaScript;Ik weet niet waarom mijn script niet draait bij het oefenen met een klasgenoot.;Leerprobleem
+R0256;Gebruikersinterfaces;Mijn ontwerp krijgt een tweede versie;Vervolgactie
+R0257;PHP;Ik haal echo en return door elkaar;Leerprobleem
+R0258;Grondslagen;Ik weet niet wat rule 110 precies doet in de oefenopdracht van vandaag.;Leerprobleem
+R0259;Informatieverwerkende systemen;Het communicatiemodel is me duidelijk;Begrip
+R0260;Python;Ik kan een dictionary uitlezen;Begrip
+R0261;Gebruikersinterfaces;De eisen van mijn ontwerp blijven te vaag in het tweede voorbeeld.;Leerprobleem
+R0262;Databases;Het combineren van tabellen lukt;Begrip
+R0263;Python;Wie kan de indexfout verklaren?;Hulpvraag
+R0264;I-les;Ik verwerk de feedback in mijn dia's. Ik reserveer hier vanavond twintig minuten voor en gebruik daarbij ook een nieuwe oefening dan degene die we tijdens het oefenen hebben gemaakt.;Vervolgactie
+R0265;Communicatie en netwerken;Ik weet niet waarom UDP geen ontvangst bevestigt met de opdracht die ik thuis heb bekeken.;Leerprobleem
+R0266;AI en NetLogo;Ik ga de setup procedure opnieuw nalopen;Vervolgactie
+R0267;Computerarchitectuur;Ik weet niet wanneer het OS ingrijpt bij het voorbeeld op het bord.;Leerprobleem
+R0268;Informatieverwerkende systemen;Het voorbeeld met de scanner snap ik bij de uitleg van dit hoofdstuk.;Begrip
+R0269;HTML, CSS en JavaScript;De afbeelding staat niet op de juiste plek. Tijdens de oefening kwam ik telkens op een nieuw antwoord uit en ik kan niet aanwijzen waar mijn redenering fout gaat.;Leerprobleem
+R0270;Databases;Ik zou uitleg over redundantie willen;Hulpvraag
+R0271;Security;Bij het voorbeeld uit de presentatie: ik vergelijk straks de beveiligingsinstellingen van twee browsers.;Vervolgactie
+R0272;Cryptografie;Ik snap het verschil tussen hashing en encryptie bij het werken aan mijn eigen opdracht.;Begrip
+R0273;Informatica in de samenleving;Met de gegevens uit de oefening: bij de domoticaprotocollen raak ik in de war.;Leerprobleem
+R0274;Communicatie en netwerken;Het verschil tussen een router en switch vergeet ik in de opdracht die we kregen.;Leerprobleem
+R0275;Communicatie en netwerken;Het tweelagenmodel vind ik lastig;Leerprobleem
+R0276;Gebruikersinterfaces;Mijn taakmodel klopt volgens mij niet;Leerprobleem
+R0277;Computerarchitectuur;Bij cachegeheugen snap ik de niveaus niet;Leerprobleem
+R0278;Informatica in de samenleving;Met de voorbeelden uit mijn aantekeningen: een slimme lamp kan ik als IoT herkennen.;Begrip
+R0279;Informatica in de samenleving;Ik ga voorbeelden van embedded systemen verzamelen;Vervolgactie
+R0280;PHP;Bij het voorbeeld uit de presentatie: mijn if statement doet wat ik verwacht.;Begrip
+R0281;PHP;Ik raak in de war bij geneste arrays bij de verwerking van de theorie.;Leerprobleem
+R0282;Computerarchitectuur;Ik vergelijk twee opslagtechnieken;Vervolgactie
+R0283;I-les;Wie kan me adviseren over de opbouw? Het zou fijn zijn als er bij dit onderwerp ook een voorbeeld met een toelichting op de tussenstappen beschikbaar komt.;Hulpvraag
+R0284;Python;Mijn lijst verandert terwijl ik erdoorheen loop;Leerprobleem
+R0285;Cryptografie;De modulorekening geeft problemen;Leerprobleem
+R0286;Cryptografie;Ik herhaal het verschil tussen cijfer en code. Daar neem ik thuis even de tijd voor zodat ik bij de volgende les een eigen uitgewerkt voorbeeld bij me heb.;Vervolgactie
+R0287;HTML, CSS en JavaScript;Kan iemand uitleggen waarom mijn link niet werkt? Is er iemand die tijdens de les even tijd heeft om met mij naar een uitgewerkt voorbeeld van dit onderdeel te kijken?;Hulpvraag
+R0288;PHP;Ik probeer straks ook invoer met het getal nul bij de uitleg van dit hoofdstuk.;Vervolgactie
+R0289;Communicatie en netwerken;Ik maak een schema van de route van een pakket. Daarna noteer ik in mijn schrift wat ik heb gedaan en vergelijk ik mijn uitwerking met de voorbeelden uit de les.;Vervolgactie
+R0290;HTML, CSS en JavaScript;Mijn menu springt steeds naar beneden;Leerprobleem
+R0291;I-les;Graag hulp bij het kiezen van voorbeelden bij een nieuwe opdracht over dit onderwerp.;Hulpvraag
+R0292;Python;Ik ga de lus stap voor stap doorlopen. Ik pak hiervoor mijn schrift en de opdrachten uit de methode erbij en werk het onderdeel in kleine stappen uit.;Vervolgactie
+R0293;Gebruikersinterfaces;Ik zie waarom een menu duidelijk moet zijn bij de oefeningen van vorige week.;Begrip
+R0294;Databases;Wilt u mijn SQL query nakijken?;Hulpvraag
+R0295;Cryptografie;Bij het oefenen zonder de uitwerking: bij Vigenère raak ik de sleutelpositie kwijt.;Leerprobleem
+R0296;PHP;Mijn variabele blijft leeg;Leerprobleem
+R0297;Grondslagen;Met het materiaal uit de les: ik maak een overzicht van analoge en digitale vormen.;Vervolgactie
+R0298;AI en NetLogo;Mijn setup procedure werkt zelfstandig;Begrip
+R0299;Grondslagen;Wie kan mijn zoekalgoritme nakijken?;Hulpvraag
+R0300;Scrum;Kunt u feedback geven op onze sprintplanning met het materiaal uit de les?;Hulpvraag
+R0301;Informatica in de samenleving;De niveaus van automatisch rijden haal ik door elkaar tijdens het werken met mijn groep.;Leerprobleem
+R0302;HTML, CSS en JavaScript;Met de voorbeelden uit mijn aantekeningen: ik zou uitleg over het box model willen.;Hulpvraag
+R0303;Cryptografie;Het RSA principe blijft ingewikkeld;Leerprobleem
+R0304;Elementaire bewerkingen;Ik heb uitleg nodig over hexadecimale omzettingen;Hulpvraag
+R0305;I-les;Mijn voorbeelden sluiten niet goed aan;Leerprobleem
+R0306;Scrum;Ik ga de sprintdoelen concreter maken;Vervolgactie
+R0307;Informatica in de samenleving;Ik zie hoe sociale media privacy beïnvloeden. Als ik een nieuw voorbeeld krijg kan ik dezelfde kennis gebruiken en uitleggen waarom mijn antwoord klopt.;Begrip
+R0308;Elementaire bewerkingen;Vanavond bouw ik een tweebits opteller;Vervolgactie
+R0309;Communicatie en netwerken;Mag ik feedback op mijn uitleg over IP bij het oefenen zonder de uitwerking?;Hulpvraag
+R0310;Grondslagen;Recursie vind ik moeilijk te volgen;Leerprobleem
+R0311;HTML, CSS en JavaScript;Ik valideer straks mijn HTML;Vervolgactie
+R0312;I-les;Ik test de interactieve opdracht vooraf;Vervolgactie
+R0313;Databases;Wie kan het verschil tussen WHERE en HAVING uitleggen in de oefenopdracht van vandaag?;Hulpvraag
+R0314;AI en NetLogo;Ik vergelijk de uitkomsten van meerdere runs in het tweede voorbeeld.;Vervolgactie
+R0315;I-les;Ik oefen morgen mijn uitleg hardop;Vervolgactie
+R0316;PHP;Vanavond herhaal ik GET en POST;Vervolgactie
+R0317;Gebruikersinterfaces;Graag advies over de leesbaarheid van mijn interface. Zou het mogelijk zijn om tijdens het volgende lesuur samen een nieuw voorbeeld te bekijken en de keuzes onderweg toe te lichten?;Hulpvraag
+R0318;AI en NetLogo;Ik snap de rol van de observer niet. De losse begrippen herken ik wel in mijn aantekeningen maar ik krijg ze nog niet goed met elkaar in verband gebracht.;Leerprobleem
+R0319;Informatica in de samenleving;Mag ik een voorbeeld van ambient intelligence zien bij de opdrachten in de methode?;Hulpvraag
+R0320;HTML, CSS en JavaScript;Mag ik hulp bij het koppelen van JavaScript bij de oefening op papier?;Hulpvraag
+R0321;Scrum;Onze Definition of Done is niet concreet genoeg. Ik heb de uitleg nog eens gelezen maar het verband tussen de verschillende onderdelen blijft voor mij onduidelijk.;Leerprobleem
+R0322;Security;Waarom HTTPS niet alles beveiligt is me onduidelijk bij de opdracht op mijn laptop.;Leerprobleem
+R0323;Security;Ik bekijk morgen de cookie-instellingen van mijn browser bij de oefeningen van vorige week.;Vervolgactie
+R0324;Gebruikersinterfaces;Ik haal een storyboard en detailontwerp door elkaar bij het laatste onderdeel van de les.;Leerprobleem
+R0325;Security;Ik zou advies over veilige wachtwoorden willen tijdens het oefenen thuis.;Hulpvraag
+R0326;Databases;Ik snap sharding nog niet;Leerprobleem
+R0327;Communicatie en netwerken;Ik vergelijk de eigenschappen van TCP en UDP. Daarna noteer ik in mijn schrift wat ik heb gedaan en vergelijk ik mijn uitwerking met de voorbeelden uit de les.;Vervolgactie
+R0328;Communicatie en netwerken;Bij het voorbeeld dat ik zelf had gekozen: een router en switch kan ik onderscheiden.;Begrip
+R0329;Computerarchitectuur;De taken van het besturingssysteem zijn helder. Ik kan ook in mijn eigen woorden uitleggen hoe het werkt en heb daar de uitleg uit de methode niet meer bij nodig.;Begrip
+R0330;I-les;Wilt u feedback geven op mijn uitleg?;Hulpvraag
+R0331;Python;Mag ik hulp bij het lezen van een bestand bij de uitleg van dit hoofdstuk?;Hulpvraag
+R0332;Elementaire bewerkingen;Bij de voorbeelden in het boek: ik weet wanneer AND een 1 geeft.;Begrip
+R0333;Scrum;Morgen splits ik mijn grote taak op;Vervolgactie
+R0334;Informatieverwerkende systemen;Ik oefen met het herkennen van uitvoer. Daarna noteer ik in mijn schrift wat ik heb gedaan en vergelijk ik mijn uitwerking met de voorbeelden uit de les.;Vervolgactie
+R0335;Informatica in de samenleving;Tijdens het practicum: ik weet niet wat een wearable slim maakt.;Leerprobleem
+R0336;Scrum;Onze Definition of Done kan ik uitleggen in de oefenopdracht van vandaag.;Begrip
+R0337;Grondslagen;Ik oefen met binair zoeken op papier;Vervolgactie
+R0338;Security;Kunt u mijn uitleg over authenticatie beoordelen met de gegevens uit de oefening?;Hulpvraag
+R0339;AI en NetLogo;Mag ik hulp bij het maken van een plot? Ik zou graag van iemand horen waarop ik precies moet letten bij een opdracht waarin dit onderwerp op een andere manier terugkomt.;Hulpvraag
+R0340;AI en NetLogo;Ik maak een extra monitor;Vervolgactie
+R0341;Elementaire bewerkingen;Bij binair optellen vergeet ik de carry;Leerprobleem
+R0342;Grondslagen;In het voorbeeld dat we samen bekeken: bij binair zoeken kies ik het verkeerde midden.;Leerprobleem
+R0343;Informatica in de samenleving;Kunt u mijn voorbeeld van IoT beoordelen bij het voorbeeld dat ik zelf had gekozen?;Hulpvraag
+R0344;Security;Ik ga mijn aantekeningen over authenticatie ordenen bij de laatste paar vragen.;Vervolgactie
+R0345;Computerarchitectuur;Wie legt het verschil tussen cache en werkgeheugen uit bij het voorbeeld uit de presentatie?;Hulpvraag
+R0346;PHP;Ik bouw een kleine pagina met een sessie tijdens het oefenen thuis.;Vervolgactie
+R0347;Databases;Een voorbeeld van een subquery zou helpen. Is er iemand die tijdens de les even tijd heeft om met mij naar een uitgewerkt voorbeeld van dit onderdeel te kijken?;Hulpvraag
+R0348;Informatieverwerkende systemen;Mijn communicatiemodel ga ik opnieuw tekenen;Vervolgactie
+R0349;HTML, CSS en JavaScript;Graag feedback op mijn HTML structuur;Hulpvraag
+R0350;AI en NetLogo;Met de voorbeelden uit mijn aantekeningen: ik weet niet waarom mijn populatie instort.;Leerprobleem
+R0351;Security;Het certificaat bij HTTPS blijft vaag;Leerprobleem
+R0352;Security;Graag uitleg over certificaten;Hulpvraag
+R0353;Computerarchitectuur;RAM en opslag zijn voor mij verschillende dingen bij de tweede helft van de opdracht.;Begrip
+R0354;Security;Ik oefen met het herkennen van phishing bij de opdrachten in de methode.;Vervolgactie
+R0355;I-les;Ik weet hoe ik de kern van een onderwerp samenvat. Ik kan ook in mijn eigen woorden uitleggen hoe het werkt en heb daar de uitleg uit het boek niet meer bij nodig.;Begrip
+R0356;I-les;Mag ik mijn presentatie vooraf laten bekijken? Is er iemand die tijdens de les even tijd heeft om met mij naar een uitgewerkt voorbeeld van dit onderdeel te kijken?;Hulpvraag
+R0357;Security;De werking van een DDoS aanval kan ik uitleggen bij de opdracht van gisteren.;Begrip
+R0358;Scrum;Graag uitleg over de burndown chart;Hulpvraag
+R0359;Gebruikersinterfaces;Ik vind het moeilijk om een persona concreet te maken met een ander voorbeeld dan in de uitleg.;Leerprobleem
+R0360;Communicatie en netwerken;Graag uitleg over TCP en UDP;Hulpvraag
+R0361;Security;Ik herken nu een poging tot phishing;Begrip
+R0362;I-les;Ik vind vragen uit de klas lastig. Bij de voorbeelden in de les lijkt het soms logisch maar zodra ik zelf een andere opdracht krijg raak ik het overzicht kwijt.;Leerprobleem
+R0363;Communicatie en netwerken;Ik begrijp waarom gegevens in pakketten gaan bij de opdrachten in de methode.;Begrip
+R0364;Gebruikersinterfaces;Bij het onderdeel van deze week: ik weet niet welke kleuren goed samengaan.;Leerprobleem
+R0365;Informatieverwerkende systemen;Ik weet welke onderdelen een systeem heeft. Bij de oefening van vandaag kon ik mijn antwoord onderbouwen zonder dat iemand mij de stappen hoefde voor te zeggen.;Begrip
+R0366;HTML, CSS en JavaScript;Ik oefen met geordende lijsten;Vervolgactie
+R0367;AI en NetLogo;Ik kan een plot toevoegen;Begrip
+R0368;Databases;Subqueries vind ik lastig;Leerprobleem
+R0369;Scrum;Ik zou advies over onze taakverdeling willen. Zou het mogelijk zijn om tijdens de volgende les samen een ander voorbeeld te bekijken en de keuzes onderweg toe te lichten?;Hulpvraag
+R0370;Cryptografie;Ik versleutel morgen een korte tekst met Caesar tijdens het werken met mijn groep.;Vervolgactie
+R0371;I-les;Ik vergeet belangrijke begrippen tijdens het presenteren;Leerprobleem
+R0372;Communicatie en netwerken;De transportlaag blijft vaag;Leerprobleem
+R0373;Python;De constructor vind ik lastig;Leerprobleem
+R0374;Communicatie en netwerken;Wie kan mijn netwerkschema controleren?;Hulpvraag
+R0375;Scrum;Ik kan een burndown chart aflezen;Begrip
+R0376;Grondslagen;Het verschil tussen map en reduce ontgaat me bij de oefening op papier.;Leerprobleem
+R0377;Informatieverwerkende systemen;Een voorbeeld van verwerking zou helpen;Hulpvraag
+R0378;AI en NetLogo;De plot verandert niet zoals verwacht;Leerprobleem
+R0379;PHP;Ik weet niet waarom mijn formulier niet post. Tijdens de oefening kwam ik telkens op een ander antwoord uit en ik kan niet aanwijzen waar mijn redenering fout gaat.;Leerprobleem
+R0380;Scrum;Bij de laatste opdracht: ik werk onze Definition of Done bij.;Vervolgactie
+R0381;Scrum;Mag ik een voorbeeld van een goede backlog zien in het voorbeeld dat we samen bekeken?;Hulpvraag
+R0382;Informatica in de samenleving;De niveaus van automatisch rijden herhaal ik bij de verwerking van de theorie.;Vervolgactie
+R0383;Informatieverwerkende systemen;Wie kan de rol van de ontvanger toelichten? Zou het mogelijk zijn om tijdens de volgende les samen een ander voorbeeld te bekijken en de keuzes onderweg toe te lichten?;Hulpvraag
+R0384;Informatieverwerkende systemen;Mag ik samen een informatiesysteem analyseren?;Hulpvraag
+R0385;Cryptografie;Vanavond oefen ik met modulo;Vervolgactie
+R0386;AI en NetLogo;Ik snap wat hatch doet;Begrip
+R0387;Informatica in de samenleving;Ik zoek een toepassing van AR in de zorg. Ik reserveer hier morgen een kwartier voor en gebruik daarbij ook een andere oefening dan degene die we in de les hebben gemaakt.;Vervolgactie
+R0388;Grondslagen;Een boom kan ik doorlopen;Begrip
+R0389;I-les;Vanavond herschrijf ik mijn introductie;Vervolgactie
+R0390;Python;Ik oefen met dictionaries;Vervolgactie
+R0391;Computerarchitectuur;Ik herken de onderdelen op het moederbord. Als ik een ander voorbeeld krijg kan ik dezelfde kennis gebruiken en uitleggen waarom mijn antwoord klopt.;Begrip
+R0392;I-les;De voorbeelden bij mijn presentatie zijn duidelijk. Ook als de vraag net anders wordt gesteld dan tijdens het oefenen weet ik wat ermee bedoeld wordt en hoe ik moet beginnen.;Begrip
+R0393;Computerarchitectuur;Bij het voorbeeld dat ik zelf had gekozen: vanavond lees ik het hoofdstuk over het OS opnieuw.;Vervolgactie
+R0394;Scrum;Ik actualiseer straks het scrumbord;Vervolgactie
+R0395;HTML, CSS en JavaScript;Met het materiaal uit de les: ik weet hoe ik een klik met JavaScript afhandel.;Begrip
+R0396;HTML, CSS en JavaScript;Ik test de pagina op verschillende schermbreedtes;Vervolgactie
+R0397;I-les;Ik kan de lesstof logisch ordenen;Begrip
+R0398;Informatieverwerkende systemen;Kunt u een ander communicatiemodel laten zien? Het zou fijn zijn als er bij dit onderwerp ook een oefening met een toelichting op de tussenstappen beschikbaar komt.;Hulpvraag
+R0399;Computerarchitectuur;Hoe de CPU instructies uitvoert vind ik lastig. De losse begrippen herken ik wel in mijn schrift maar ik krijg ze nog niet goed met elkaar in verband gebracht.;Leerprobleem
+R0400;Python;Ik snap het verschil tussen een klasse en object tijdens het werken in de les.;Begrip
